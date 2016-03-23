@@ -4,11 +4,9 @@ PostgreSQL is the database server which is used for Vital 1.0 & 2.0 alike. Howev
 
 **Installation**   
 1. Use this only if you know what you are doing. Doing this in development environment is OK. Check before running this in production.    
-
 `sudo apt-get update`  
 
-2. The below code installs and starts the database server   
-
+2.The below code installs and starts the database server   
 `sudo apt-get install postgresql postgresql-contrib`     
 
 **Server setup**    
@@ -23,6 +21,7 @@ Change /etc/postgresql/<version>/main/pg_hba.conf similar to below
 
 Also change `listen_addresses = '*'` in /etc/postgresql/<version>/main/postgresql.conf
 
-**To check if this configuration worked**
-Use Navicat to remote access the database. 
-Note - To get navicat licence details, talk to the prof
+**To check if this configuration worked**     
+Use Navicat to remote access the database.
+[Navicat setup](https://github.com/richiedjohnson/vital2.0/blob/master/blog-resources/NAVICAT.pdf)         
+Note - To get navicat licence details, talk to the prof     
