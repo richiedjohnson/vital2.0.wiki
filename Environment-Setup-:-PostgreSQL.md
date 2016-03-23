@@ -12,14 +12,14 @@ PostgreSQL is the database server which is used for Vital 1.0 & 2.0 alike. Howev
 **Server setup**    
 On installation postgreSQL creates an account called "postgres" on the server. We need to set the password of this PostgreSQL user (role) to allow us to connect to the database from outside of the server.
 
-Type `sudo -u postgres psql postgres` in the terminal. This connects to postgres database as postgres user.    
-Then type in `\password postgres` to set a new password for postgres database account. It is advised **not** to create password for the corresponding unix account to allow login. To exit psql after this - type /q
+1. Type `sudo -u postgres psql postgres` in the terminal. This connects to postgres database as postgres user.    
 
-Change /etc/postgresql/<version>/main/pg_hba.conf similar to below    
+2. Then type in `\password postgres` to set a new password for postgres database account. It is advised **not** to create password for the corresponding unix account to allow login. To exit psql after this - type /q
 
+3. Change /etc/postgresql/<version>/main/pg_hba.conf similar to below    
 <img src="https://github.com/richiedjohnson/vital2.0/blob/master/blog-resources/postgres-setup.png" width=350px height=250px />       
 
-Also change `listen_addresses = '*'` in /etc/postgresql/<version>/main/postgresql.conf
+4. Also change `listen_addresses = '*'` in /etc/postgresql/<version>/main/postgresql.conf
 
 **To check if this configuration worked**     
 Use Navicat to remote access the database.
