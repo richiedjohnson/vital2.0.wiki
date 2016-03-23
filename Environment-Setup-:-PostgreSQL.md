@@ -19,14 +19,10 @@ Then type in `\password postgres` to set a new password for postgres database ac
 
 Change /etc/postgresql/<version>/main/pg_hba.conf similar to below    
 
-`# Database administrative login by Unix domain socket         
- local   all             postgres                                trust       
- # TYPE  DATABASE        USER            ADDRESS                 METHOD         
- local   all             all                                     trust        
- # "local" is for Unix domain socket connections only       
- local   all             all                                     peer      
- # IPv4 local connections:          
- host    all             all             127.0.0.1/32            md5         
- host    all             all             xxx.xxx.xxx.xxx/xxx     md5         
- # IPv6 local connections:         
- host    all             all             ::1/128                 md5`         
+<img src="https://github.com/richiedjohnson/vital2.0/blob/master/blog-resources/postgres-setup.png" width=350px height=250px />       
+
+Also change `listen_addresses = '*'` in /etc/postgresql/<version>/main/postgresql.conf
+
+**To check if this configuration worked**
+Use Navicat to remote access the database. 
+Note - To get navicat licence details, talk to the prof
